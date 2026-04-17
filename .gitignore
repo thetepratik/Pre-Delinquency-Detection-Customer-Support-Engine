@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pkl
+*.db
+data/customers.csv
+models/model_meta.json
+reports/*.html
+.env
